@@ -59,18 +59,7 @@
 <br />
 
 <!-- Static projects heading -->
-<h2>📱 PROJECT</h2>
 
-<p>
-  <img src="https://img.shields.io/badge/RECORD-F778BA?style=flat-square" alt="Record" />
-  <img src="https://img.shields.io/badge/PLACE-0D96F6?style=flat-square" alt="Place" />
-  <img src="https://img.shields.io/badge/RHYTHM-7B61FF?style=flat-square" alt="Rhythm" />
-  <img src="https://img.shields.io/badge/DIARY-FF7EB6?style=flat-square" alt="Diary" />
-  <img src="https://img.shields.io/badge/WEATHER-147EFB?style=flat-square" alt="Weather" />
-  <img src="https://img.shields.io/badge/CHECK--IN-3FCF8E?style=flat-square" alt="Check in" />
-  <img src="https://img.shields.io/badge/SCHEDULE-61DAFB?style=flat-square" alt="Schedule" />
-  <img src="https://img.shields.io/badge/GAME-FFB800?style=flat-square" alt="Game" />
-</p>
 
 <br />
 
